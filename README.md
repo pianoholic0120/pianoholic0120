@@ -11,15 +11,15 @@ At National Taiwan University, I work in image processing, multimedia and comput
 
 **EndoCDCG**\
 Constrained dense correspondence graphs for structure-from-motion on endoscopic video.\
-<sub>IEEE ICIP 2026 &emsp; [Project page](https://pianoholic0120.github.io/EndoCDCG/) &emsp; [Paper](https://doi.org/10.1109/ICIP61757.2026.11630223)</sub>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/venue-dark.png"><img src="assets/links/venue-light.png" height="21" alt="IEEE ICIP 2026"></picture> &emsp; <a href="https://pianoholic0120.github.io/EndoCDCG/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/project-page-dark.png"><img src="assets/links/project-page-light.png" height="21" alt="Project page"></picture></a> &emsp; <a href="https://doi.org/10.1109/ICIP61757.2026.11630223"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/paper-dark.png"><img src="assets/links/paper-light.png" height="21" alt="Paper"></picture></a>
 
 **Computational Endoscopy Index**\
-One place to follow research where endoscopy meets computer vision, machine learning and robotics: more than 27,000 papers, filterable by task, method, dataset and venue tier, with links to code where it exists. It refreshes every morning and can email you what is new.\
-<sub>[Open the index](https://pianoholic0120.github.io/computational-endoscopy/)</sub>
+More than 27,000 papers where endoscopy meets computer vision, machine learning and robotics, searchable by task, method and dataset, and updated every morning.\
+<a href="https://pianoholic0120.github.io/computational-endoscopy/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/open-index-dark.png"><img src="assets/links/open-index-light.png" height="21" alt="Open the index"></picture></a> &emsp; <a href="https://pianoholic0120.github.io/computational-endoscopy/subscribe.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/subscribe-dark.png"><img src="assets/links/subscribe-light.png" height="21" alt="Get new papers by email"></picture></a>
 
 ### Course projects at NTU
 
-<sub>[Digital&nbsp;Image&nbsp;Processing](https://github.com/pianoholic0120/Digital-Image-Processing) &emsp; [Digital&nbsp;Image&nbsp;Synthesis](https://github.com/pianoholic0120/Digital-Image-Synthesis) &emsp; [Computer&nbsp;Vision](https://github.com/pianoholic0120/CV-Final) &emsp; [Deep&nbsp;Learning&nbsp;for&nbsp;NLP](https://github.com/pianoholic0120/2026-Spring-NTU-DLNLP-Teaching-Monster) &emsp; [Talks&nbsp;and&nbsp;Proposals](https://github.com/pianoholic0120/Presentations-Proposals)</sub>
+<a href="https://github.com/pianoholic0120/Digital-Image-Processing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/dip-dark.png"><img src="assets/links/dip-light.png" height="29" alt="Digital Image Processing"></picture></a> &emsp; <a href="https://github.com/pianoholic0120/Digital-Image-Synthesis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/dis-dark.png"><img src="assets/links/dis-light.png" height="29" alt="Digital Image Synthesis"></picture></a> &emsp; <a href="https://github.com/pianoholic0120/CV-Final"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/cv-dark.png"><img src="assets/links/cv-light.png" height="29" alt="Computer Vision"></picture></a> &emsp; <a href="https://github.com/pianoholic0120/2026-Spring-NTU-DLNLP-Teaching-Monster"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/dlnlp-dark.png"><img src="assets/links/dlnlp-light.png" height="29" alt="Deep Learning for NLP"></picture></a> &emsp; <a href="https://github.com/pianoholic0120/Presentations-Proposals"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/talks-dark.png"><img src="assets/links/talks-light.png" height="29" alt="Talks and Proposals"></picture></a>
 
 ### Outside research
 
